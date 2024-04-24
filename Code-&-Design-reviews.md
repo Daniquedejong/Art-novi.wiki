@@ -22,6 +22,6 @@ Op woensdag 24 april heb ik een gesprek gehad met Justus over de indeling van mi
 <img src='https://github.com/Daniquedejong/Art-novi/assets/112856683/7dd203ed-cb40-454e-afdc-6e7ecdd86194' width=20%>
 <img src='https://github.com/Daniquedejong/Art-novi/assets/112856683/1bf4a131-022f-4879-9ea4-3275ecd35f48' width=50%>
 
-Verder heeft hij me ook nog websites als tip gegeven om te kijken naar goede fonts of voor mij logo:
+Verder heeft hij me ook nog websites als tip gegeven om te kijken naar goede fonts of voor een logo:
 * [Vicarel](https://www.vicarelstudios.com/work)
 * [Myfonts](https://www.myfonts.com/collections/hertz-font-fontfont?queryId=87a8a906e6dd3b759c1aa7401f51ffd4&index=universal_search_data&objectIDs=5452977002)

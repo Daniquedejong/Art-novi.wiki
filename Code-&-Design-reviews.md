@@ -20,3 +20,4 @@ Het kwam er op neer dat ik me nu eerst moet gaan focussen op het maken van een h
 Op woensdag 24 april heb ik een gesprek gehad met Justus over de indeling van mijn hygraph. Ik heb hem mijn sitemap en content model laten zien om hem een duidelijk beeld te geven. Ik begrijp hygraph, maar het was voor mij toch nog een klein beetje onduidelijk hoe je de opbouw bij 'schema' moest beginnen, omdat visual thinking al bestond toen ik eraan begon. Justus heeft me uitgelegd hoe het zit en nu begrijp ik het. Ik kan nu beginnen met content in Hygraph zetten!
 
 <img src='https://github.com/Daniquedejong/Art-novi/assets/112856683/7dd203ed-cb40-454e-afdc-6e7ecdd86194' width=20%>
+<img src='https://github.com/Daniquedejong/Art-novi/assets/112856683/1bf4a131-022f-4879-9ea4-3275ecd35f48' width=50%>

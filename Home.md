@@ -9,3 +9,5 @@
 [🌍Integreren](https://github.com/Daniquedejong/Art-novi/wiki/4.-Integreren%F0%9F%8C%8D)
 
 [📝Testen](https://github.com/Daniquedejong/Art-novi/wiki/5.-Testen%F0%9F%93%9D)
+
+[Code & design reviews](https://github.com/Daniquedejong/Art-novi/wiki/Code-&-Design-reviews)

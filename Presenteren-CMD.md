@@ -8,5 +8,5 @@ Ik heb vandaag de b=map theorie gepresenteerd aan een paar klasgenoten. Ik heb v
 
 Verder heb ik ook nog wat ontwerpmethodes uitgelegd. Deze hebben we heel veel gebruikt bij cmd. Deze kunnen ze inzetten bij het ontwerpen van nieuwe webapplicaties. 
 
-<img src='https://github.com/Daniquedejong/Art-novi/assets/112856683/73871c3c-6184-437c-ac9b-e4300f9de583' width=60%>
+<img src='https://github.com/Daniquedejong/Art-novi/assets/112856683/73871c3c-6184-437c-ac9b-e4300f9de583' width=80%>
 
